@@ -1,0 +1,19 @@
+{
+  "name": "graphic-translation",
+  "private": true,
+  "license": "UNLICENSED",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "用交互式架构图逐步讲解神经网络的输入输出、推理、训练与损失计算。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gingkoleaves/Graphic_Translation.git"
+  },
+  "homepage": "https://github.com/Gingkoleaves/Graphic_Translation#readme",
+  "bugs": "https://github.com/Gingkoleaves/Graphic_Translation/issues",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node check.mjs"
+  }
+}

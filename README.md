@@ -1,5 +1,7 @@
 # 图解模型 · Graphic Translation
 
+[**在线体验**](https://gingkoleaves.github.io/Graphic_Translation/) · [MIT License](LICENSE)
+
 用可以逐步播放的架构图读懂模型。选一个例子，沿着高亮的箭头看数据从哪里来、经过哪些计算、最后变成什么，再切到训练页看模型怎样根据误差调整参数。
 
 当前收录 **12 个交互式模型**。界面使用中文，保留论文中常见的英文术语和张量形状。项目使用原生 JavaScript、CSS 和 SVG，无需安装前端依赖、下载模型权重或配置 GPU。
@@ -62,4 +64,4 @@ npm run dev
 
 ## 许可
 
-当前保留所有权利，详见 [LICENSE](LICENSE)。引用的论文、模型名称及第三方材料归各自权利人所有。
+本项目的代码与原创文档采用 [MIT License](LICENSE)。引用的论文、模型名称及第三方材料归各自权利人所有。
